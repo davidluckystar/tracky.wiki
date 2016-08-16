@@ -1,10 +1,12 @@
 **Note**: this features are for the next phase but it's absolutelly not restricted to do them whenever you want :cat:
-## Feature 1: important tracky marker
+## Feature 1: Important tracky marker
 Each tracky could have the :star: switcher which will identify that "Wow! This was a gooood time spending.". So it's kinda the same as **favorite** or **important** flag. But in the future charts and reports it will be interpreted with utmost importance.
 
 So the communication will be like `POST /toggleImportant?id=1` which will toggle the important state of particular tracky.
 
 ## Feature 2: Grouped by project trackies
+This feature will affect the `GET /trackies` interface
+
 Sometimes it's easier to understand what's going on if the trackies of the same type are grouped together. So lets take an example: consider we have the following trackies:
 
 |           description           | project | start |  end  |
