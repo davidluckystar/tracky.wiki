@@ -9,3 +9,6 @@ I'm totally satisfied with pie chart like it's on [toggl](https://www.toggl.com/
 
 # Weekly report
 Weekly report should contain less information:
+
+Here is example of weekly report created by toogl
+![](https://github.com/davidluckystar/tracky/blob/master/docs/img/weekly_report.png)
