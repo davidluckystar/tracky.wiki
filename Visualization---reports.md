@@ -9,6 +9,9 @@ I'm totally satisfied with pie chart like it's on [toggl](https://www.toggl.com/
 
 # Weekly report
 Weekly report should contain less information:
+* table for each day of week and projects involved + summary
+* bar chart: x - day of week; y - number of time spend each day
+* total time tracked for week
 
 Here is example of weekly report created by toogl
 ![](https://github.com/davidluckystar/tracky/blob/master/docs/img/weekly_report.png)
