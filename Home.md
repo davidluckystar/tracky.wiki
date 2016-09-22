@@ -2,7 +2,8 @@
 
 There are a lot of proposals but this page contains the core functionality required
 
-## Tracking time
+# Tracking time
+## Tracky (time management)
 The main scope of app is **tracky**
 * `text` - the description of what was done
 * `start` - the start time of activity
@@ -35,3 +36,10 @@ There should be a basic user switch mechanism, initially maybe even without auth
 There should be `GET /users` to get the full users list to get a hint which users to switch between.
 
 :exclamation: The trackies should be bound to user -> this means that different users get different trackies
+
+# Food tracking
+## Foody (food management)
+* `name` - what is the product
+* `date` - date
+* `weight` (optional) - your weight
+* `size`(optional) - the size that matters for you :smile_cat: (waist, virtual health points)
