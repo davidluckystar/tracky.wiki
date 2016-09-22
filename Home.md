@@ -40,6 +40,19 @@ There should be `GET /users` to get the full users list to get a hint which user
 # Food tracking
 ## Foody (food management)
 * `name` - what is the product
+* `person` - the name of person
 * `date` - date
-* `weight` (optional) - your weight
-* `size`(optional) - the size that matters for you :smile_cat: (waist, virtual health points)
+* `weight` (optional) - weight in grams of consumed :hamburger: food
+## Product
+* `name`
+* `ccal` (optional) - kilo calories per 100 gram
+* `p` (optional) - proteins per 100 gram
+* `c` (optional) - carbonades per 100 gram
+* `f` (optional) - fat per 100 gram
+## PersonProgress
+* `name` - Lesha or Kristino4ka :bear: 
+* `date` - date :calendar: 
+* `weight` (optional) - the number of kilos in your ass + other body parts
+* `breast` (optional) - ...
+* `waist` (optional) - ...
+* `hips` (optional) - ...
