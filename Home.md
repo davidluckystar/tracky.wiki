@@ -43,12 +43,14 @@ There should be `GET /users` to get the full users list to get a hint which user
 * `person` - the name of person
 * `date` - date
 * `weight` (optional) - weight in grams of consumed :hamburger: food
+
 ## Product
 * `name`
 * `ccal` (optional) - kilo calories per 100 gram
 * `p` (optional) - proteins per 100 gram
 * `c` (optional) - carbonades per 100 gram
 * `f` (optional) - fat per 100 gram
+
 ## PersonProgress
 * `name` - Lesha or Kristino4ka :bear: 
 * `date` - date :calendar: 
